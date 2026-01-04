@@ -1,38 +1,22 @@
-Free Download Source Code "Event Registration and Attendance System "
+# College Event Management System
 
-FIRST Download
+A web-based system developed using PHP and MySQL to manage college events, attendees, and registrations.
 
-1.XAMPP
+## Features
+- Admin and Registrar login
+- Event creation and status management
+- Attendee registration and tracking
+- Dashboard analytics
+- Role-based access control
 
-2."TEXT EDITOR" NOTEPAD++ OR SUBLIME TEXT 3 / ETC.
+## Tech Stack
+- Frontend: HTML, CSS, JavaScript, Bootstrap
+- Backend: PHP
+- Database: MySQL
 
-3"eras"
-
-4. Download the zip file/ download winrar
-
-5. Extract the file and copy "eras" folder
-
-6.Paste inside root directory/ where you install xammp local disk C: drive D: drive E: paste: (for xampp/htdocs, 
-
-7. Open PHPMyAdmin (http://localhost/phpmyadmin)
-
-8. Create a database with name eras_db
-6. Import eras_db.sql file(given inside the zip package in SQL file folder)
-
-7.Run the script http://localhost/eras
-
-Username: admin@admin.com
-Password: admin123
-
-USER LOGIN:
-
-create your own
-
-
-***** IF YOU FIND ANY ERRORS OR ANY PROBLEMS RELATED THIS PROGRAM, FEEL FREE TO CONTACT US *****  
-
-***** LEAVE A COMMENT IF YOU LOVED OUR WORK  AND SUBSCRIBE OUR CHANNEL *****
-
-***** FOR MORE PROJECTS :- https://1sourcecodr.blogspot.com/ *****
-
-#THANK YOU FOR DOWNLOADING
+## How to Run
+1. Install XAMPP
+2. Clone this repository into htdocs
+3. Import database file into phpMyAdmin
+4. Update config/db_connect.php with database credentials
+5. Run on http://localhost/eras
