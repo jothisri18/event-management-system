@@ -1,0 +1,7 @@
+/config/db_connect.php
+/.vscode/
+/nbproject/
+/.idea/
+/vendor/
+/node_modules/
+*.log
